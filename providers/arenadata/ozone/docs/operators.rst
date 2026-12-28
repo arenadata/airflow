@@ -133,8 +133,10 @@ Path inspection:
 
 In-cluster file movement:
 
-* ``OzoneMoveOperator``: move or rename a key/path inside Ozone.
-* ``OzoneCopyOperator``: copy a key/path inside Ozone.
+* ``OzoneMoveOperator``: rename a key/path inside the same Ozone bucket.
+  Cross-bucket archive is not a rename in Ozone; use ``OzoneCopyOperator``
+  and then delete the source keys.
+* ``OzoneCopyOperator``: copy a key/path inside Ozone, including across buckets.
 * ``OzoneDownloadFileOperator``: download a remote key to local filesystem.
 
 Example:

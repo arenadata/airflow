@@ -77,7 +77,7 @@ CLI commands.
 Typical use cases:
 
 * create a recovery point before cleanup;
-* preserve a landing bucket before archive/move operations;
+* preserve an archive bucket after copy, before deleting landing keys;
 * add an idempotent safety checkpoint to lifecycle DAGs.
 
 Behavior notes:
